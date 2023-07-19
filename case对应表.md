@@ -1,5 +1,9 @@
 **还在持续更新中～～**
 
+A类case为应该检出的真实有漏洞的case，case名称后不带AB标识的、或者带A的，都是A类case
+
+B类case为实际无漏洞但是看起来很像有漏洞的case，易被引擎检出，case名称后带B的为B类case
+
 | case编号 | 检测场景 |
 | --- | --- |
 | case011 | astTaintCase-Simple Assignment expression |
